@@ -1,0 +1,76 @@
+.ProductContainer{
+    padding:20px;
+}
+.ProductContainer .inner-one{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+.ProductContainer .inner-one .product{
+    flex: 1 1 calc(25% - 20px); 
+    box-sizing:border-box;
+    border:1px solid #ddd;
+    border-radius:8px;
+    padding:10px;
+    transition: transform 0.3s;
+}
+.ProductContainer .inner-one .product :hover{
+    transform: scale(1.05);
+}
+.ProductContainer .inner-one .product .inner-image img{
+    width:100%;
+    height:180px;
+    object-fit:cover; /* cắt ảnh sao cho không bị méo mà vẫn phủ đủ khung */
+    border-radius:4px;
+}
+.ProductContainer .inner-one .product .inner-name{
+    font-size:16px;
+    font-weight:bold;
+    margin-top:10px;
+    color:#333;
+}
+.ProductContainer .inner-one .product .inner-price{
+    color: #e91e63;
+    font-weight:bold;
+    margin-top:5px;
+}
+/* inner-two */
+.inner-two{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top:20px;
+    gap:10px;
+}
+.inner-two button.nut, 
+.inner-two button.nut-left,
+.inner-two button.nut-right{
+    background-color:#f0f0f0;
+    border:1px solid #100f0f;
+    color:#333;
+    padding:8px 12px;
+    font-size:16px;
+    cursor:pointer;
+    width:40px;
+    height:40px;    
+    transition:background-color 0.2 ease;
+}
+.inner-two button.nut:hover, 
+.inner-two button.nut-left:hover, 
+.inner-two button.nut-right:hover{
+    background-color:#ddd;
+}
+ .inner-two button.nut.active{
+    background-color:green;
+    color:white;
+    font-weight:bold;
+    border-color:#1ae650;
+    
+}
+button.nut-left,
+button.nut-right{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+/*end inner-two */
